@@ -85,8 +85,8 @@ public class CommandManager {
     }
 
     private static class NavigationArgumentType implements ArgumentType<Coordinates> {
-        private final Vec2Argument vec2ArgumentType = Vec2Argument.vec2();
-        private final Vec3Argument vec3ArgumentType = Vec3Argument.vec3();
+        private final ArgumentType<Coordinates> vec2ArgumentType = Vec2Argument.vec2();
+        private final ArgumentType<Coordinates> vec3ArgumentType = Vec3Argument.vec3();
 
         @Override
         public Coordinates parse(StringReader reader) throws CommandSyntaxException {

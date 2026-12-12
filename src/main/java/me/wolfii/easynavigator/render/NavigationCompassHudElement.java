@@ -13,7 +13,7 @@ import java.util.Objects;
 
 public class NavigationCompassHudElement implements HudElement {
     @Override
-    public void extractRenderState(@NonNull GuiGraphicsExtractor graphics, @NonNull DeltaTracker ignored) {
+    public void extractRenderState(@NonNull GuiGraphicsExtractor graphics) {
         if (!EasyNavigator.hasTarget()) return;
         if (Config.getConfig().immersiveMode && EasyNavigator.isNavigationPaused()) return;
         ItemStack itemStack = EasyNavigator.getCompassItemStack();
